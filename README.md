@@ -3,7 +3,8 @@
 `https://a01037780022-sudo.github.io/` 의 루트 안내 페이지입니다.
 
 - **무료 타로 카드 뽑기**: https://a01037780022-sudo.github.io/tarot/ (저장소: `a01037780022-sudo/tarot`)
-- **1:1 전화상담 바로결제 (페이앱)**: https://www.payapp.kr/L/z4qoB1
+- **10분 전화상담 바로결제 (페이앱, 22,000원)**: https://www.payapp.kr/L/z4qRv8
+- **30분 전화상담 바로결제 (페이앱, 38,000원)**: https://www.payapp.kr/L/z4qoB1
 - **카카오톡 채널 '타로 태양골드'**: https://pf.kakao.com/_zMxcsn
 - **네이버 블로그**: https://m.blog.naver.com/msmh6595
 - **운세7 썬라이트 선생님**: https://www.unse7.com/counselors/detail/11398

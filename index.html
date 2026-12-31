@@ -238,6 +238,47 @@
     .site-footer .disclaimer { margin-top: .5rem; color: #875739; font-weight: 600; }
     .site-footer .copy { margin-top: 1.1rem; color: #9b8474; font-size: .8rem; }
 
+    /* Deep auto reading banner */
+    .deep-promo { padding: clamp(3.4rem, 7vw, 5.6rem) 0; background: linear-gradient(180deg, #fff8ee, #fff1dd); }
+    .deep-promo .deep-card {
+      position: relative; overflow: hidden; max-width: 880px; margin: 0 auto;
+      padding: clamp(1.8rem, 5vw, 3.2rem); border-radius: 2rem; text-align: center; color: #fff1e4;
+      background:
+        radial-gradient(ellipse at 85% 12%, #b5764a66 0, transparent 55%),
+        radial-gradient(ellipse at 8% 96%, #683348 0, transparent 55%),
+        linear-gradient(135deg, #2a1b28, #4a2940 68%, #392235);
+      box-shadow: 0 24px 60px #26192233;
+    }
+    .deep-promo .deep-eyebrow {
+      display: inline-block; margin: 0 0 .9rem; padding: .32rem .95rem;
+      border: 1px solid #eac88866; border-radius: 999px;
+      color: #f4cb86; font-size: .78rem; font-weight: 800; letter-spacing: .12em;
+    }
+    .deep-promo h2 {
+      margin: 0 0 .8rem; font-family: Georgia, "Times New Roman", Batang, serif;
+      font-size: clamp(1.6rem, 4.6vw, 2.5rem); line-height: 1.28; letter-spacing: -.04em; color: #ffe4b8;
+    }
+    .deep-promo h2 .deep-sub { display: block; margin-top: .25rem; font-size: .72em; color: #f4cb86; }
+    .deep-promo p {
+      max-width: 44rem; margin: 0 auto 1.6rem; color: #f6e2d5;
+      font-size: clamp(.95rem, 2vw, 1.05rem); line-height: 1.8; word-break: keep-all;
+    }
+    .deep-promo .deep-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
+      min-height: 54px; padding: .9rem 1.8rem; border-radius: 999px;
+      background: linear-gradient(110deg, #f5da9b, #dca45f 50%, #f8dca2); color: #322119;
+      border: 1px solid #f2d49c; box-shadow: 0 10px 25px #120b1255, inset 0 1px #fff7de;
+      font-weight: 800; font-size: 1.05rem; line-height: 1.35; text-decoration: none; text-align: center;
+      transition: transform .15s ease, filter .15s ease;
+    }
+    .deep-promo .deep-cta:hover { transform: translateY(-2px); filter: brightness(1.04); }
+    .deep-promo .deep-points {
+      list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.3rem;
+      margin: 1.3rem 0 0; padding: 0; color: #e8cfc4; font-size: .85rem; font-weight: 600;
+    }
+    .deep-promo .deep-points li { display: inline-flex; align-items: center; gap: .4rem; }
+    .deep-promo .deep-points li::before { content: "\2726"; color: #eac888; font-size: .7rem; }
+
     @media (max-width: 860px) {
       .cards, .step-list, .plans { grid-template-columns: 1fr; }
       .plan p, .card p { min-height: 0; }
@@ -250,11 +291,15 @@
       .hero-points { gap: .4rem 1rem; font-size: .85rem; }
       .step-list li { padding: 1.2rem 1.2rem 1.2rem 3.7rem; }
       .step-list li::before { left: 1rem; top: 1.15rem; width: 1.9rem; height: 1.9rem; }
+      .deep-promo .deep-cta { width: 100%; }
+      .deep-promo .deep-eyebrow { font-size: .7rem; letter-spacing: .05em; padding: .3rem .8rem; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .btn { transition: none; }
       .btn:hover { transform: none; }
+      .deep-promo .deep-cta { transition: none; }
+      .deep-promo .deep-cta:hover { transform: none; }
     }
   </style>
 </head>
@@ -341,6 +386,22 @@
             <p>1:1 전화상담은 페이앱으로 바로 결제하고, 약속한 시간에 썬라이트 선생님과 이야기를 나눕니다.</p>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <section class="deep-promo" id="deep-reading" aria-labelledby="deep-reading-title">
+      <div class="wrap">
+        <div class="deep-card">
+          <span class="deep-eyebrow">DEEP AUTO READING · 4개 주제 올인원</span>
+          <h2 id="deep-reading-title">10,000원 심층 자동 리딩 <span class="deep-sub">(4개 주제 올인원)</span></h2>
+          <p>재회 · 상대방 속마음 · 금전·사업 · 2027 신년운 — 전화·대기 없이 카드 3장 뽑고 바로 확인!</p>
+          <a class="deep-cta" href="https://a01037780022-sudo.github.io/tarot/deep.html">10,000원 심층 리딩 보러가기 <span aria-hidden="true">→</span></a>
+          <ul class="deep-points" aria-label="심층 리딩 특징">
+            <li>카드 3장 심층 풀이</li>
+            <li>전화·대기 없이 즉시 확인</li>
+            <li>4개 주제 올인원</li>
+          </ul>
+        </div>
       </div>
     </section>
 

@@ -160,7 +160,7 @@
     .section-head p { margin: 0; color: #73574b; }
 
     /* Cards */
-    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.15rem; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
     .card {
       display: flex; flex-direction: column; min-width: 0;
       padding: 1.8rem; border: 1px solid #f2d2ad; border-radius: 1.5rem;
@@ -277,6 +277,8 @@
     }
     .deep-promo .deep-points li { display: inline-flex; align-items: center; gap: .4rem; }
     .deep-promo .deep-points li::before { content: "\2726"; color: #eac888; font-size: .7rem; }
+    .consult .deep-promo { padding: 0; background: none; margin-bottom: clamp(1.5rem, 4vw, 2.2rem); }
+    .consult .deep-promo .deep-card { max-width: 880px; }
 
     @media (max-width: 860px) {
       .cards, .step-list, .plans { grid-template-columns: 1fr; }
@@ -430,16 +432,10 @@
             <a class="more" href="https://a01037780022-sudo.github.io/tarot/">무료 타로 보러 가기 ☀</a>
           </article>
           <article class="card">
-            <span class="icon" aria-hidden="true">✷</span>
-            <h3>10,000원 심층 자동 리딩</h3>
-            <p>재회·속마음·금전·2027 신년운 4개 주제를 직접 카드 3장 뽑고 바로 리딩까지 만나보세요.</p>
-            <a class="more" href="https://a01037780022-sudo.github.io/tarot/deep.html">심층 자동 리딩 시작하기 →</a>
-          </article>
-          <article class="card">
             <span class="icon" aria-hidden="true">☎</span>
             <h3>1:1 전화 타로 상담</h3>
-            <p>10분 상담 22,000원, 20분 집중 상담 38,000원. 카카오톡 채널 '타로 태양골드'나 전화로 시간을 맞추고, 페이앱으로 바로 결제할 수 있습니다.</p>
-            <a class="more" href="#consult">상담 가격·신청 보기 ↓</a>
+            <p>짧게 묻고 싶은 질문도, 오래 마음에 담아둔 고민도. 카카오톡 채널 '타로 태양골드'나 전화로 가능한 시간을 문의해 보세요.</p>
+            <a class="more" href="#consult">상담·리딩 안내 보기 ↓</a>
           </article>
         </div>
       </div>
@@ -462,35 +458,32 @@
             <p>카카오톡 채널 '타로 태양골드' 또는 전화 010-3778-0022로 원하는 상담과 가능한 시간을 문의해 주세요.</p>
           </li>
           <li>
-            <h3>결제하고 상담 시작</h3>
-            <p>1:1 전화상담은 페이앱으로 바로 결제하고, 약속한 시간에 썬라이트 선생님과 이야기를 나눕니다.</p>
+            <h3>예약하고 상담 시작</h3>
+            <p>카카오톡 채널이나 전화로 시간을 맞추고, 예약이 잡히면 안내드리는 방법으로 결제한 뒤 약속한 시간에 썬라이트 선생님과 이야기를 나눕니다.</p>
           </li>
         </ol>
-      </div>
-    </section>
-
-    <section class="deep-promo" id="deep-reading" aria-labelledby="deep-reading-title">
-      <div class="wrap">
-        <div class="deep-card">
-          <span class="deep-eyebrow">DEEP AUTO READING · 4개 주제 올인원</span>
-          <h2 id="deep-reading-title">10,000원 심층 자동 리딩 <span class="deep-sub">(4개 주제 올인원)</span></h2>
-          <p>재회 · 상대방 속마음 · 금전·사업 · 2027 신년운 — 전화·대기 없이 카드 3장 뽑고 바로 확인!</p>
-          <a class="deep-cta" href="https://a01037780022-sudo.github.io/tarot/deep.html">10,000원 심층 리딩 보러가기 <span aria-hidden="true">→</span></a>
-          <ul class="deep-points" aria-label="심층 리딩 특징">
-            <li>카드 3장 심층 풀이</li>
-            <li>전화·대기 없이 즉시 확인</li>
-            <li>4개 주제 올인원</li>
-          </ul>
-        </div>
       </div>
     </section>
 
     <section class="section consult" id="consult" aria-labelledby="consult-title">
       <div class="wrap">
         <div class="section-head">
-          <span class="kicker">Sunlight Tarot · 1:1 consultation</span>
+          <span class="kicker">Sunlight Tarot · 리딩 &amp; 1:1 상담</span>
           <h2 id="consult-title">지금 내게 필요한 상담을 골라보세요</h2>
-          <p>짧게 묻고 싶은 질문부터 오래 마음에 담아둔 고민까지. 지금 필요한 상담을 골라 문의해 주세요.</p>
+          <p>짧게 묻고 싶은 질문부터 오래 마음에 담아둔 고민까지. 아래에서 리딩과 전화상담 중 지금 필요한 것을 골라 문의해 주세요.</p>
+        </div>
+        <div class="deep-promo" id="deep-reading" aria-labelledby="deep-reading-title">
+          <div class="deep-card">
+            <span class="deep-eyebrow">DEEP AUTO READING · 4개 주제 올인원</span>
+            <h2 id="deep-reading-title">10,000원 심층 자동 리딩 <span class="deep-sub">(4개 주제 올인원)</span></h2>
+            <p>재회 · 상대방 속마음 · 금전·사업 · 2027 신년운 — 전화·대기 없이 카드 3장 뽑고 바로 확인!</p>
+            <a class="deep-cta" href="https://a01037780022-sudo.github.io/tarot/deep.html">심층 자동 리딩 시작하기 <span aria-hidden="true">→</span></a>
+            <ul class="deep-points" aria-label="심층 리딩 특징">
+              <li>카드 3장 심층 풀이</li>
+              <li>전화·대기 없이 즉시 확인</li>
+              <li>4개 주제 올인원</li>
+            </ul>
+          </div>
         </div>
         <div class="plans">
           <article class="plan">
@@ -498,22 +491,17 @@
             <h3>10분 상담</h3>
             <p>지금 가장 궁금한 이야기를 가볍게 꺼내고 싶을 때</p>
             <div class="price">22,000<small>원</small></div>
-            <a class="link" href="https://www.payapp.kr/L/z4qRv8" target="_blank" rel="noopener noreferrer">10분 상담 바로결제 ↗</a>
+            <a class="link" href="https://pf.kakao.com/_zMxcsn" target="_blank" rel="noopener noreferrer">카카오 채널로 예약·문의 ↗</a>
           </article>
           <article class="plan featured">
             <div class="mark"><span>DEEPER READING</span><span aria-hidden="true">✺</span></div>
             <h3>20분 집중 상담</h3>
             <p>복잡하게 얽힌 이야기를 더 깊이 들여다보고 싶을 때</p>
             <div class="price">38,000<small>원</small></div>
-            <a class="link" href="https://www.payapp.kr/L/z4qoB1" target="_blank" rel="noopener noreferrer">20분 집중 상담 바로결제 ↗</a>
+            <a class="link" href="https://pf.kakao.com/_zMxcsn" target="_blank" rel="noopener noreferrer">카카오 채널로 예약·문의 ↗</a>
           </article>
         </div>
-        <p class="note">상담 가능 시간과 진행 방법은 카카오 채널 또는 전화로 문의해 주세요.<br>각 상담의 결제 버튼을 누르면 페이앱 결제 페이지로 바로 이동합니다.</p>
-        <div class="btn-row consult-actions">
-          <a class="btn btn-outline" href="https://www.payapp.kr/L/z4qRv8" target="_blank" rel="noopener noreferrer">💳 10분 전화상담 바로결제 (22,000원) ↗</a>
-          <a class="btn btn-sun" href="https://www.payapp.kr/L/z4qoB1" target="_blank" rel="noopener noreferrer">💳 20분 전화상담 바로결제 (38,000원) ↗</a>
-          <a class="btn btn-outline" href="https://a01037780022-sudo.github.io/tarot/">무료 타로 보러 가기 ☀</a>
-        </div>
+        <p class="note">상담 가능 시간과 진행 방법은 카카오 채널 또는 전화로 문의해 주세요.<br>예약이 잡히면 결제 방법을 안내해 드립니다.</p>
       </div>
     </section>
 
@@ -524,11 +512,8 @@
           <h2 id="contact-title">조금 더 깊게 이야기해 볼까요?</h2>
           <p>연애·재회, 일과 진로, 사업·금전, 궁합까지. 상담 일정과 진행 방법은 카카오톡 채널이나 전화로 문의해 주세요.</p>
           <div class="btn-row">
-            <a class="btn btn-kakao" href="https://pf.kakao.com/_zMxcsn" target="_blank" rel="noopener noreferrer">카카오톡 채널 '타로 태양골드' ↗</a>
-            <a class="btn btn-ghost" href="https://www.payapp.kr/L/z4qRv8" target="_blank" rel="noopener noreferrer">💳 10분 전화상담 바로결제 (22,000원) ↗</a>
-            <a class="btn btn-sun" href="https://www.payapp.kr/L/z4qoB1" target="_blank" rel="noopener noreferrer">💳 20분 전화상담 바로결제 (38,000원) ↗</a>
+            <a class="btn btn-kakao" href="https://pf.kakao.com/_zMxcsn" target="_blank" rel="noopener noreferrer">카카오 채널 홈 보기 ↗</a>
             <a class="btn btn-ghost" href="https://m.blog.naver.com/msmh6595" target="_blank" rel="noopener noreferrer">네이버 블로그 ↗</a>
-            <a class="btn btn-ghost" href="https://a01037780022-sudo.github.io/tarot/deep.html">10,000원 심층 자동 리딩 →</a>
           </div>
           <ul class="contact-details">
             <li>전화 <a href="tel:+821037780022">010-3778-0022</a></li>

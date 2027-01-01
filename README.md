@@ -7,7 +7,6 @@
 - **30분 전화상담 바로결제 (페이앱, 38,000원)**: https://www.payapp.kr/L/z4qoB1
 - **카카오톡 채널 '타로 태양골드'**: https://pf.kakao.com/_zMxcsn
 - **네이버 블로그**: https://m.blog.naver.com/msmh6595
-- **운세7 썬라이트 선생님**: https://www.unse7.com/counselors/detail/11398
 
 ## 파일
 

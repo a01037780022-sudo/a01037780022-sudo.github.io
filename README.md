@@ -15,6 +15,12 @@
 - `sitemap.xml` — 루트와 `/tarot/` 주소 등록
 - `.nojekyll` — GitHub Pages Jekyll 빌드 생략
 
+## 페이지 구성 메모
+
+- 히어로 버튼 두 개는 '무료 타로 보기 바로가기'(→ `https://a01037780022-sudo.github.io/tarot/#reading` 카드 뽑기 섹션으로 이동)와 '심층 분석 리딩 바로가기'(→ `https://a01037780022-sudo.github.io/tarot/deep.html`)입니다.
+- 실제 상담 후기(`#real-reviews`)는 히어로 아래가 아니라 페이지 맨 뒤, `<footer>` 바로 위에 놓습니다. 루트에는 후기 작성 카드(`#reviews`)를 두지 않습니다.
+- 모바일(640px 이하)에서는 히어로 버튼 두 개가 한 줄씩 세로로 쌓입니다.
+
 ## 검색 등록 메모
 
 - 네이버 서치어드바이저 소유확인 메타태그는 `index.html`의 `<!-- naver-site-verification -->` 주석 자리에 넣습니다.
